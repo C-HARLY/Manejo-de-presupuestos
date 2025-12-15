@@ -1,0 +1,26 @@
+﻿@model TipoCuenta
+
+@{
+    ViewData["Title"] = "Crear Tipo Cuenta";
+}
+
+<h1>CREAR TIPO CUENTA</h1>
+<h5>Se refiere a como podemos agrupar cuentas.
+    Ejemplos: prestamos, Tarjetas, etc.
+</h5>
+
+@*este div sirve para generar la alerta cuando el usuario envie data invalida en el form*@
+<div asp-validation-summary="All" class="text-danger"></div>
+
+@* form para enviar la data desde la web *@
+<form  asp-action="Crear">
+
+
+    <div class="mb-3">
+        <label asp-for="Nombre" class="col-form-label"></label> 
+        <input type="text" asp-for="Nombre" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-dark">Enviar</button>
+</form>
+
